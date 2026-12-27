@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Pure-Kernel NegRupV4 Proof of the Exact Mixed van der Waerden Number W(3, 14) = 186 in Lean 4.36.0"
+  description: >-
+    Unconditional, pure-kernel Lean 4.36.0 formalization establishing the exact two-colour
+    mixed van der Waerden number Green14.W 3 14 = 186 (OEIS A007783, Ben Green Open Problem 14)
+    via the fourth-generation zero-Mathlib four-mask 16-bit burst-macro replay engine
+    NegRupEngineV4. The complete upper-bound refutation (45,105,389 packed 16-bit V4
+    instructions across 11,013 blocks and 9,540,433 terminal leaves, including 26,028,733
+    forced-red eager 3-AP closures, 9,532,014 binary splits, and 4,209 constructive palindrome
+    mirror splits) is partitioned into 64 dependency-free pure-Init shards
+    (W314Shard00..W314Shard63, <= 6,596 lines and <= 3.70 MB each), paired
+    with the explicit 29-red-vertex lower-bound witness on {0, ..., 184} (W314Lower). The core
+    finite theorem NegRupV4.X14 : NegRupV4.Exact 186 14, all 64 shards, and all core engine
+    soundness proofs require zero Mathlib imports and depend solely on [propext] (with
+    NegRupV4.finish axiom-free). A 267-line Mathlib bridge (Solution.lean) proves the verbatim
+    Google DeepMind Formal Conjectures statement Green14.W_3_14 : Green14.W 3 14 = 186 under
+    default heartbeats, zero sorry, zero native_decide, and standard axioms
+    [propext, Classical.choice, Quot.sound].
+  authors:
+    - name: "Helton091"
+      github: "Helton091"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - name: "Helton091"
+      github: "Helton091"
+
+classification:
+  arxiv: ["math.CO", "cs.LO"]
+  msc2020: ["05D10", "11B25", "68V15"]
+
+sources:
+  - title: "Pure-Kernel NegRupV4 Proof of Green14.W 3 14 = 186 in Lean 4.36.0"
+    authors:
+      - "Helton091"
+    type: "original-proof"
+    relationship: "other"
+    note: >-
+      First presented in this repository. Mathematical priority for the classical value
+      W(3, 14) = 186 belongs to Michal Kouril (Ph.D. Dissertation, University of Cincinnati,
+      2006; surveyed in Ahmed, Kullmann, and Snevily, DAM 174, 2014). This repository
+      contributes the fourth-generation zero-Mathlib constructive four-mask 16-bit burst-macro
+      kernel engine NegRupEngineV4 (doubled-stride blue bitmap eliminating odd/even tables,
+      16-bit instructions grouped in 4-step 64-bit bursts packed 32 per arbitrary-precision
+      Nat, constructive symmetry invariant, [propext]-only core theorem NegRupV4.X14), a
+      64-way parallel shard layout, and a complete end-to-end Lean 4.36.0 formalization of
+      Green14.W_3_14 : Green14.W 3 14 = 186. No prior public Lean 4 formalization of
+      W(3, 14) = 186 was found in our 2026-12-27 audit of FormalConjectures, the Palomar
+      Registry, and public GitHub repositories.
+  - title: "A Backtracking Framework for Beowulf Clusters with an Extension to Multi-Cluster Computation and SAT Benchmark Problem Implementation"
+    authors:
+      - "Michal Kouril"
+    type: "thesis"
+    location: "Ph.D. Dissertation, University of Cincinnati (2006)"
+    relationship: "background"
+  - title: "On the van der Waerden numbers w(2; 3, t)"
+    authors:
+      - "Tanbir Ahmed"
+      - "Oliver Kullmann"
+      - "Hunter Snevily"
+    id: "https://arxiv.org/abs/1102.5433"
+    type: "paper"
+    location: "Discrete Applied Mathematics 174 (2014), 27-51"
+    relationship: "background"
+  - title: "OEIS Sequence A007783: Mixed Van der Waerden numbers w(n, 3; 2)"
+    id: "https://oeis.org/A007783"
+    type: "other"
+    location: "https://oeis.org/A007783"
+    relationship: "background"
+  - title: "100 Open Problems (Problem 14)"
+    authors:
+      - "Ben Green"
+    id: "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.14"
+    type: "other"
+    location: "Problem 14"
+    relationship: "background"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean"
+    relationship: "adapts"
+    note: >-
+      Definitions Set.IsAPOfLengthWith, Set.IsAPOfLength, Green14.mixedMonoAPGuaranteeSet,
+      Green14.W, and target theorem Green14.W_3_14 : Green14.W 3 14 = 186 match this
+      Apache-2.0 file verbatim (line 220; unclaimed with 0 formal_proof links on main as of
+      2026-12-27).
+  - id: "https://github.com/Helton091/vdw-w313-exact-negrup-v3-lean4"
+    relationship: "other"
+    note: >-
+      Companion repository establishing W(3, 13) = 160 via NegRupEngineV3 and 16 parallel
+      pure-Init shards.
+  - id: "https://github.com/Helton091/vdw-w3k-exact-negrup-lean4"
+    relationship: "other"
+    note: >-
+      Companion repository establishing W(3, 8) = 58 through W(3, 12) = 135 via NegRupEngine
+      and NegRupV2.
+  - id: "PALOMAR-2026-12-08-000037"
+    relationship: "other"
+    note: "Prior Palomar-registered exact mixed van der Waerden formalization for W(3, 9) = 77."
+  - id: "PALOMAR-2026-12-25-000062"
+    relationship: "other"
+    note: "Prior Palomar-registered exact mixed van der Waerden formalization for W(3, 8) = 58."
+
+status:
+  scope: >-
+    For comparator.json, unconditionally proves Green14.W_3_14 : Green14.W 3 14 = 186 under
+    the verbatim FormalConjectures/GreensOpenProblems/14.lean definition. The pure-Init core
+    (NegRupEngineV4, W314States, W314Shard00..W314Shard63, W314Upper, W314Lower, W314Exact)
+    depends strictly on [propext] alone (with NegRupV4.finish axiom-free); Solution.lean
+    bridges NegRupV4.X14 directly into Green14.W 3 14 = 186 (using the upper-bound refutation
+    to witness nonemptiness of mixedMonoAPGuaranteeSet without Hales-Jewett) under standard
+    axioms [propext, Classical.choice, Quot.sound].
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex (gpt-6.3-astra)", "Google Gemini (Antigravity)"]
+      framework: "Antigravity multi-agent research workflow"
+      tool_setup: >-
+        C++17 lookahead-guided proof stream synthesis and independent replay verification
+        (45,105,389 16-bit V4 instructions in 11,013 blocks), constructive zero-Mathlib
+        NegRupEngineV4 kernel soundness proof, 64-way parallel pure-Init shard packaging,
+        and Lean 4.36.0 + Mathlib (fc4f59e577feb1a4956671bc04ac18aaaf8cd842) verification
+        under -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false and
+        default heartbeats.
+      cost:
+        hardware: "Local workstation (20-core CPU; 8 parallel lean.exe shard workers)"
+      prompting_notes: >-
+        Human-directed research campaign combining C++ certificate synthesis, constructive
+        Lean 4 kernel engineering, 64-way parallel sharding, and local Lean.Kernel.isDefEq auditing.
+  notes: >-
+    Proof search, kernel engine design, sharding, and Mathlib bridging were conducted under
+    human direction with AI agent assistance; every theorem is unconditionally verified by
+    the Lean 4.36.0 kernel using only standard axioms (and [propext] alone on NegRupV4.X14).
+
+fidelity:
+  divergences: "none known"
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Passed full 72-module cold compilation under Lean 4.36.0 (-DwarningAsError=true, default
+    heartbeats, Stage A 2.42s + 64 shards built in parallel in 901.23s
+    on 8 workers + Stage C assembly 15.11s), isolated Lake smoke build,
+    24+3 static guard (0/24 + 0/3 hits across all 71 non-Challenge files, raw and
+    comment-stripped; Challenge has only its 1 target sorry and 0/3 extra), 87-declaration
+    #print axioms audit (80 pure-Init declarations strictly [propext], 1
+    pure-Init declaration axiom-free, 6 Mathlib bridge declarations strictly
+    [propext, Classical.choice, Quot.sound]), and local Lean.Kernel.isDefEq + structEq
+    comparator verification (COMPARATOR_OVERALL_PASS=true).
+
+alignment:
+  namespace: "Green14"
+  statements:
+    - source: "W(3, 14) = 186 (FormalConjectures/GreensOpenProblems/14.lean:220)"
+      lean: "Green14.W_3_14"
+      module: "Challenge"
+      status: "proved"
+      note: >-
+        Exact statement matching FormalConjectures/GreensOpenProblems/14.lean verbatim;
+        upper bound via 64 parallel pure-Init NegRupV4 shards (11,013 blocks / 45,105,389
+        instructions) and lower bound via 29-red-vertex bitmask
+        R14 = 0x50006080805008080310004c00a0804140088006100420 on {0, ..., 184}.
+
+acknowledgements: >-
+  Definitions Set.IsAPOfLengthWith, Set.IsAPOfLength, Green14.mixedMonoAPGuaranteeSet,
+  Green14.W, and target Green14.W_3_14 match google-deepmind/formal-conjectures (Apache-2.0);
+  Lean 4 and Mathlib4 communities.

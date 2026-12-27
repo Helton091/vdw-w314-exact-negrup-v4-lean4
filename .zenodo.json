@@ -1,0 +1,43 @@
+{
+  "title": "Pure-Kernel NegRupV4 Proof of the Exact Mixed van der Waerden Number W(3, 14) = 186 in Lean 4.36.0",
+  "description": "Unconditional Lean 4.36.0 pure-kernel proof of Green14.W 3 14 = 186 (OEIS A007783, Ben Green Open Problem 14) via the zero-Mathlib constructive NegRupEngineV4 four-mask 16-bit burst-macro replay machine (45,105,389 16-bit instructions across 11,013 blocks in 64 dependency-free parallel shards, plus an explicit 29-red-vertex lower witness on {0, ..., 184}). NegRupV4.X14 depends solely on [propext], and Solution.lean bridges directly to the verbatim FormalConjectures statement Green14.W_3_14 under standard axioms only.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Helton091"
+    }
+  ],
+  "keywords": [
+    "van der Waerden numbers",
+    "mixed van der Waerden numbers",
+    "W(3,14) = 186",
+    "RUP proofs",
+    "eager 3-AP closure",
+    "Lean 4",
+    "formal verification",
+    "Palomar Registry",
+    "OEIS A007783"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://oeis.org/A007783",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/Helton091/vdw-w313-exact-negrup-v3-lean4",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/Helton091/vdw-w3k-exact-negrup-lean4",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

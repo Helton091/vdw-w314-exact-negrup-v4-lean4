@@ -1,0 +1,227 @@
+name = "vdw_w314_exact_negrup_v4"
+defaultTargets = ["Challenge", "NegRupEngineV4", "W314States", "W314Shard00", "W314Shard01", "W314Shard02", "W314Shard03", "W314Shard04", "W314Shard05", "W314Shard06", "W314Shard07", "W314Shard08", "W314Shard09", "W314Shard10", "W314Shard11", "W314Shard12", "W314Shard13", "W314Shard14", "W314Shard15", "W314Shard16", "W314Shard17", "W314Shard18", "W314Shard19", "W314Shard20", "W314Shard21", "W314Shard22", "W314Shard23", "W314Shard24", "W314Shard25", "W314Shard26", "W314Shard27", "W314Shard28", "W314Shard29", "W314Shard30", "W314Shard31", "W314Shard32", "W314Shard33", "W314Shard34", "W314Shard35", "W314Shard36", "W314Shard37", "W314Shard38", "W314Shard39", "W314Shard40", "W314Shard41", "W314Shard42", "W314Shard43", "W314Shard44", "W314Shard45", "W314Shard46", "W314Shard47", "W314Shard48", "W314Shard49", "W314Shard50", "W314Shard51", "W314Shard52", "W314Shard53", "W314Shard54", "W314Shard55", "W314Shard56", "W314Shard57", "W314Shard58", "W314Shard59", "W314Shard60", "W314Shard61", "W314Shard62", "W314Shard63", "W314Upper", "W314Lower", "W314Exact", "Solution", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "NegRupEngineV4"
+
+[[lean_lib]]
+name = "W314States"
+
+[[lean_lib]]
+name = "W314Shard00"
+
+[[lean_lib]]
+name = "W314Shard01"
+
+[[lean_lib]]
+name = "W314Shard02"
+
+[[lean_lib]]
+name = "W314Shard03"
+
+[[lean_lib]]
+name = "W314Shard04"
+
+[[lean_lib]]
+name = "W314Shard05"
+
+[[lean_lib]]
+name = "W314Shard06"
+
+[[lean_lib]]
+name = "W314Shard07"
+
+[[lean_lib]]
+name = "W314Shard08"
+
+[[lean_lib]]
+name = "W314Shard09"
+
+[[lean_lib]]
+name = "W314Shard10"
+
+[[lean_lib]]
+name = "W314Shard11"
+
+[[lean_lib]]
+name = "W314Shard12"
+
+[[lean_lib]]
+name = "W314Shard13"
+
+[[lean_lib]]
+name = "W314Shard14"
+
+[[lean_lib]]
+name = "W314Shard15"
+
+[[lean_lib]]
+name = "W314Shard16"
+
+[[lean_lib]]
+name = "W314Shard17"
+
+[[lean_lib]]
+name = "W314Shard18"
+
+[[lean_lib]]
+name = "W314Shard19"
+
+[[lean_lib]]
+name = "W314Shard20"
+
+[[lean_lib]]
+name = "W314Shard21"
+
+[[lean_lib]]
+name = "W314Shard22"
+
+[[lean_lib]]
+name = "W314Shard23"
+
+[[lean_lib]]
+name = "W314Shard24"
+
+[[lean_lib]]
+name = "W314Shard25"
+
+[[lean_lib]]
+name = "W314Shard26"
+
+[[lean_lib]]
+name = "W314Shard27"
+
+[[lean_lib]]
+name = "W314Shard28"
+
+[[lean_lib]]
+name = "W314Shard29"
+
+[[lean_lib]]
+name = "W314Shard30"
+
+[[lean_lib]]
+name = "W314Shard31"
+
+[[lean_lib]]
+name = "W314Shard32"
+
+[[lean_lib]]
+name = "W314Shard33"
+
+[[lean_lib]]
+name = "W314Shard34"
+
+[[lean_lib]]
+name = "W314Shard35"
+
+[[lean_lib]]
+name = "W314Shard36"
+
+[[lean_lib]]
+name = "W314Shard37"
+
+[[lean_lib]]
+name = "W314Shard38"
+
+[[lean_lib]]
+name = "W314Shard39"
+
+[[lean_lib]]
+name = "W314Shard40"
+
+[[lean_lib]]
+name = "W314Shard41"
+
+[[lean_lib]]
+name = "W314Shard42"
+
+[[lean_lib]]
+name = "W314Shard43"
+
+[[lean_lib]]
+name = "W314Shard44"
+
+[[lean_lib]]
+name = "W314Shard45"
+
+[[lean_lib]]
+name = "W314Shard46"
+
+[[lean_lib]]
+name = "W314Shard47"
+
+[[lean_lib]]
+name = "W314Shard48"
+
+[[lean_lib]]
+name = "W314Shard49"
+
+[[lean_lib]]
+name = "W314Shard50"
+
+[[lean_lib]]
+name = "W314Shard51"
+
+[[lean_lib]]
+name = "W314Shard52"
+
+[[lean_lib]]
+name = "W314Shard53"
+
+[[lean_lib]]
+name = "W314Shard54"
+
+[[lean_lib]]
+name = "W314Shard55"
+
+[[lean_lib]]
+name = "W314Shard56"
+
+[[lean_lib]]
+name = "W314Shard57"
+
+[[lean_lib]]
+name = "W314Shard58"
+
+[[lean_lib]]
+name = "W314Shard59"
+
+[[lean_lib]]
+name = "W314Shard60"
+
+[[lean_lib]]
+name = "W314Shard61"
+
+[[lean_lib]]
+name = "W314Shard62"
+
+[[lean_lib]]
+name = "W314Shard63"
+
+[[lean_lib]]
+name = "W314Upper"
+
+[[lean_lib]]
+name = "W314Lower"
+
+[[lean_lib]]
+name = "W314Exact"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"
