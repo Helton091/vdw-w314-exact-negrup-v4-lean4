@@ -40,15 +40,19 @@ sources:
     note: >-
       First presented in this repository. Mathematical priority for the classical value
       W(3, 14) = 186 belongs to Michal Kouril (Ph.D. Dissertation, University of Cincinnati,
-      2006; surveyed in Ahmed, Kullmann, and Snevily, DAM 174, 2014). This repository
-      contributes the fourth-generation zero-Mathlib constructive four-mask 16-bit burst-macro
-      kernel engine NegRupEngineV4 (doubled-stride blue bitmap eliminating odd/even tables,
-      16-bit instructions grouped in 4-step 64-bit bursts packed 32 per arbitrary-precision
-      Nat, constructive symmetry invariant, [propext]-only core theorem NegRupV4.X14), a
-      64-way parallel shard layout, and a complete end-to-end Lean 4.36.0 formalization of
-      Green14.W_3_14 : Green14.W 3 14 = 186. No prior public Lean 4 formalization of
-      W(3, 14) = 186 was found in our 2026-12-27 audit of FormalConjectures, the Palomar
-      Registry, and public GitHub repositories.
+      2006; surveyed in Ahmed, Kullmann, and Snevily, DAM 174, 2014). Independent earlier
+      public Lean 4 formalizations of W(3, 10) = 97 through W(3, 14) = 186 (including
+      W(3, 14) = 186) were posted on lefttosolve.com (GuillaumeBAUD-coder/open-math-agents /
+      lefttosolve2/open-math-agents, Nov 27-29, 2026; not registered on Palomar and not linked
+      in google-deepmind/formal-conjectures as of 2027-01-01), using elevated
+      set_option maxHeartbeats overrides (e.g., up to 379x on W(3, 13)). This repository
+      contributes an independent default-heartbeat, zero-set_option, decide +kernel, pure-Init
+      [propext]-only NegRupV4 64-way dependency-free parallel-sharded kernel formalization
+      (45,105,389 packed 16-bit macro instructions across 11,013 blocks; doubled-stride blue
+      bitmap eliminating odd/even tables; 4-step 64-bit bursts packed 32 per arbitrary-precision
+      Nat; constructive symmetry invariant; NegRupV4.X14 depending solely on [propext])
+      packaged for the Palomar Registry and FormalConjectures
+      (Green14.W_3_14 : Green14.W 3 14 = 186).
   - title: "A Backtracking Framework for Beowulf Clusters with an Extension to Multi-Cluster Computation and SAT Benchmark Problem Implementation"
     authors:
       - "Michal Kouril"
@@ -83,8 +87,18 @@ related_formalizations:
     note: >-
       Definitions Set.IsAPOfLengthWith, Set.IsAPOfLength, Green14.mixedMonoAPGuaranteeSet,
       Green14.W, and target theorem Green14.W_3_14 : Green14.W 3 14 = 186 match this
-      Apache-2.0 file verbatim (line 220; unclaimed with 0 formal_proof links on main as of
-      2026-12-27).
+      Apache-2.0 file verbatim (line 220; not linked to any formal_proof on main as of
+      2027-01-01).
+  - id: "https://github.com/GuillaumeBAUD-coder/open-math-agents"
+    relationship: "other"
+    note: >-
+      Independent earlier public Lean 4 formalizations of W(3, 10) = 97 through W(3, 14) = 186
+      (including W(3, 14) = 186) posted on lefttosolve.com (GuillaumeBAUD-coder/open-math-agents
+      / lefttosolve2/open-math-agents, Nov 27-29, 2026; not registered on Palomar and not linked
+      in google-deepmind/formal-conjectures as of 2027-01-01). Those earlier files rely on
+      elevated set_option maxHeartbeats overrides (e.g., up to 379x on W(3, 13)); this
+      repository provides an independent default-heartbeat, zero-set_option, decide +kernel,
+      pure-Init [propext]-only NegRupV4 64-way parallel-sharded kernel formalization.
   - id: "https://github.com/Helton091/vdw-w313-exact-negrup-v3-lean4"
     relationship: "other"
     note: >-
